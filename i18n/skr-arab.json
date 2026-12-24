@@ -1,9 +1,45 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"wiki-seo-desc": "فی ورقہ میٹا سیٹنگز جیویں کلیدی لفظاں تے تفصیل، عنوان بدلݨ، تے وکھرے سائٹ تصدیق ٹیگز دی اجازت ݙیندے",
+	"wiki-seo-empty-attr-tag": "خرابی: &lt;seo&gt; ٹیگ وچ گھٹ توں گھٹ ہک غیر خالی وصف ہووݨا چاہیدے۔",
+	"wiki-seo-empty-attr-parser": "خرابی: <nowiki>{{#seo:}}</nowiki> وچ گھٹ توں گھٹ ہک غیر خالی وصف ہووݨا چاہیدے۔",
+	"wiki-seo-invalid-generator": "خرابی: $1 ہک درست میٹا ڈیٹا جنریٹر کائنی۔",
+	"wiki-seo-missing-page-title": "خرابی: ݙتا گیا ورقہ عنوان غلط ہے۔",
+	"pageinfo-header-seo": "SEO خصوصیات",
+	"wiki-seo-pageinfo-below": "[https://www.mediawiki.org/wiki/Extension:WikiSEO توسیع:WikiSEO] توں معلومات",
+	"wiki-seo-pageinfo-header-description": "تفصیل",
+	"wiki-seo-pageinfo-header-content": "مواد",
+	"wiki-seo-param-title": "ورقہ عنوان:",
+	"wiki-seo-param-title-description": "اے وصف <code>&lt;title&gt;</code> عنصر دے مواد کوں قابو کریندے۔",
+	"wiki-seo-param-title_mode": "عنوان موڈ:",
+	"wiki-seo-param-title_mode-description": "[https://www.mediawiki.org/wiki/Extension:WikiSEO#Title_Modes مزید_معلومات]",
+	"wiki-seo-param-title_separator": "عنوان جدا کرݨ آلا:",
+	"wiki-seo-param-title_separator-description": "[https://www.mediawiki.org/wiki/Extension:WikiSEO#Title_Modes مزید معلومات]",
+	"wiki-seo-param-keywords": "کلیدی لفظ:",
+	"wiki-seo-param-keywords-description": "اے وصف <code>keywords</code> تے <code>article:tag</code> عناصر دے مواد کوں قابو کریندے۔",
+	"wiki-seo-param-description": "مضمون تفصیل:",
+	"wiki-seo-param-description-description": "اے وصف <code>description</code> تے <code>og:description</code> عناصر دے مواد کوں قابو کریندے۔",
+	"wiki-seo-param-robots": "کرالر موڈ (robots):",
 	"wiki-seo-param-google_bot": "گوگل بوٹ ماڈیول:",
-	"wiki-seo-param-site_name": "سائٹ ناں:"
+	"wiki-seo-param-image": "مضمون تصویر:",
+	"wiki-seo-param-image-description": "اے وصف <code>og:image</code> عنصر دے مواد کوں قابو کریندے۔ اے تصویر زیادہ تر سوشل میڈیا تے تھمب نیل دے طور تے ݙکھائی ݙیندی ہے۔",
+	"wiki-seo-param-image_width": "تصویر چوڑائی:",
+	"wiki-seo-param-image_height": "تصویر اچائی:",
+	"wiki-seo-param-image_alt": "تصویر متبادل متن:",
+	"wiki-seo-param-type": "مضمون قسم:",
+	"wiki-seo-param-site_name": "سائٹ ناں:",
+	"wiki-seo-param-locale": "مضمون لوکیل:",
+	"wiki-seo-param-section": "مضمون حصہ:",
+	"wiki-seo-param-author": "مضمون مصنف:",
+	"wiki-seo-param-published_time": "مضمون شائع تھیوݨ دی تاریخ:",
+	"wiki-seo-param-twitter_site": "سائٹ ٹویٹر ہینڈل:",
+	"wiki-seo-api-disabled": "تصویر بݨاوݨ بند ہے، $wgWikiSeoEnableSocialImages = true مقرر کرو",
+	"wiki-seo-api-imagick-missing": "PHP Imagick موجود کائنی",
+	"wiki-seo-api-title-empty": "عنوان پیرامیٹر خالی ہے",
+	"wiki-seo-api-image-error": "سوشل میڈیا تصویر بݨاوݨ ممکن کائنی"
 }
